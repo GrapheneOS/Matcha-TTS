@@ -4,7 +4,7 @@ onnxscript==0.5.7
 # --------- pytorch --------- #
 torch==2.9.1
 torchvision==0.24.1
-lightning==2.6.0
+lightning==2.6.6
 torchmetrics==1.8.2
 
 # --------- hydra --------- #
